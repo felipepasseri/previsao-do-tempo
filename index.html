@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="index.js" type="module" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="fas fa-cloud-sun"></i> Previsão do Tempo</h1>
+        <div class="search-box">
+          <input
+            type="text"
+            id="cityInput"
+            placeholder="Digite o nome da cidade..."
+          />
+          <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+      </header>
+
+      <main>
+        <section class="current-weather">
+          <div class="weather-card">
+        </section>
+
+        <!-- <section class="forecast">
+          <h2>Próximos 7 dias</h2>
+          <div class="forecast-grid" id="forecastList">
+            <div class="forecast-item">
+              <div class="day">Seg</div>
+              <i class="fas fa-cloud"></i>
+              <div class="temp">24°C</div>
+            </div>
+            <div class="forecast-item">
+              <div class="day">Ter</div>
+              <i class="fas fa-cloud-rain"></i>
+              <div class="temp">22°C</div>
+            </div>
+            <div class="forecast-item">
+              <div class="day">Qua</div>
+              <i class="fas fa-sun"></i>
+              <div class="temp">26°C</div>
+            </div>
+            <div class="forecast-item">
+              <div class="day">Qui</div>
+              <i class="fas fa-cloud-sun"></i>
+              <div class="temp">27°C</div>
+            </div>
+            <div class="forecast-item">
+              <div class="day">Sex</div>
+              <i class="fas fa-bolt"></i>
+              <div class="temp">23°C</div>
+            </div>
+            <div class="forecast-item">
+              <div class="day">Sáb</div>
+              <i class="fas fa-snowflake"></i>
+              <div class="temp">20°C</div>
+            </div>
+            <div class="forecast-item">
+              <div class="day">Dom</div>
+              <i class="fas fa-cloud-showers-heavy"></i>
+              <div class="temp">21°C</div>
+            </div>
+          </div>
+        </section> -->
+      </main>
+
+      <footer>
+        <p>
+          2026 Previsão do Tempo. Dados da
+          <a href="https://openweathermap.org" target="_blank"
+            >OpenWeatherMap</a
+          >
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
